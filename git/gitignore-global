@@ -20,6 +20,7 @@ Thumbs.db
 .claude/
 CLAUDE.md
 .claude-*
+**/.claude/settings.local.json
 
 # Grok Build / xAI agent files
 # Instruction files (these are the main ones to watch out for)
@@ -45,4 +46,5 @@ GEMINI.md
 
 # MCP
 .mcp.json
+
 
